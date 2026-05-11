@@ -1,0 +1,23 @@
+
+body, p, h2, h3, h4, h5, h6, a, input, button, li, label, option, select {
+    font-family:  sans-serif;
+}
+input {
+    font-family: arial;
+}
+h1 {
+    font-family: sans-serif;
+    font-size: 50px;
+}
+
+.hero-heading {
+    font-family: serif;
+}
+
+body {
+    background-color: var(--contrast-bg, #ffffff);
+    color: var(--contrast-color, #000000);
+}
+html.font-small p, html.font-small a:not(.hero-button), html.font-small li, html.font-small label, html.font-small button:not(.hero-button) { font-size: 14px !important; }
+html.font-medium p, html.font-medium a:not(.hero-button), html.font-medium li, html.font-medium label, html.font-medium button:not(.hero-button) { font-size: 16px !important; }
+html.font-large p, html.font-large a:not(.hero-button), html.font-large li, html.font-large label, html.font-large button:not(.hero-button) { font-size: 20px !important; }

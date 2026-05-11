@@ -1,0 +1,78 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    padding-top: 0px;
+    background-color: var(--contrast-bg, #ffffff);
+    color: var(--contrast-color, #000000);
+}
+
+html.dark body {
+    background: #1a1a1a;
+    color: #ffffff;
+}
+
+html.dark .topnav {
+    background-color: #4a0000;
+}
+
+html.dark .result-card {
+    border-color: #444;
+    color: #ffffff;
+}
+
+html.dark .result-card h2 {
+    color: #ffffff;
+}
+
+html.dark .result-card p {
+    color: #aaa;
+}
+
+html.dark .no-results {
+    color: #aaa;
+}
+
+html.dark .search-page h1 {
+    color: #ffffff;
+}
+
+.search-page {
+    max-width: 800px;
+    margin: 0;
+    padding: 40px 30px;
+    text-align: left;
+}
+
+.search-page h1 {
+    margin-bottom: 30px;
+    color: #000000;
+}
+
+.result-card {
+    display: block;
+    padding: 20px;
+    margin-bottom: 15px;
+    border: 2px solid #8b8b8b;
+    text-decoration: none;
+    color: black;
+}
+
+.result-card h2 {
+    color: #000000;
+    margin-bottom: 5px;
+}
+
+.result-card p {
+    color: #666;
+    font-size: 14px;
+}
+
+.no-results {
+    font-size: 20px;
+    color: #666;
+    margin-top: 20px;
+}
